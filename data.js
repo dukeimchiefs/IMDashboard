@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-24 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-11-30 15:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=f239eea0
+// payload v=e2189364
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -30,7 +30,8 @@ const SAMPLE_DATA = {
         19,
         20,
         21,
-        22
+        22,
+        23
     ],
     "weekMonths": [
         "Jul",
@@ -50,6 +51,7 @@ const SAMPLE_DATA = {
         "Oct",
         "Oct",
         "Oct",
+        "Nov",
         "Nov",
         "Nov",
         "Nov",
@@ -88,7 +90,8 @@ const SAMPLE_DATA = {
                 10,
                 30,
                 0,
-                40
+                40,
+                0
             ],
             "rank": 1,
             "prevRank": 1
@@ -125,7 +128,8 @@ const SAMPLE_DATA = {
                 0,
                 40,
                 30,
-                25
+                25,
+                0
             ],
             "rank": 2,
             "prevRank": 2
@@ -162,7 +166,8 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 0,
-                60
+                60,
+                0
             ],
             "rank": 3,
             "prevRank": 3
@@ -199,7 +204,8 @@ const SAMPLE_DATA = {
                 10,
                 50,
                 0,
-                20
+                20,
+                0
             ],
             "rank": 4,
             "prevRank": 4
@@ -236,7 +242,8 @@ const SAMPLE_DATA = {
                 0,
                 10,
                 0,
-                60
+                60,
+                0
             ],
             "rank": 5,
             "prevRank": 5
@@ -273,7 +280,8 @@ const SAMPLE_DATA = {
                 0,
                 0,
                 30,
-                50
+                50,
+                0
             ],
             "rank": 6,
             "prevRank": 6
@@ -310,7 +318,8 @@ const SAMPLE_DATA = {
                 0,
                 0,
                 0,
-                20
+                20,
+                0
             ],
             "rank": 7,
             "prevRank": 7
@@ -347,10 +356,49 @@ const SAMPLE_DATA = {
                 10,
                 110,
                 30,
+                0,
                 0
             ],
             "rank": 8,
             "prevRank": 8
+        },
+        {
+            "name": "Team Codeblazers",
+            "color": "#eb6834",
+            "total": 610,
+            "monthly": [
+                200,
+                100,
+                170,
+                100,
+                40
+            ],
+            "weekly": [
+                50,
+                10,
+                40,
+                100,
+                40,
+                60,
+                0,
+                0,
+                0,
+                60,
+                70,
+                0,
+                50,
+                80,
+                0,
+                10,
+                0,
+                0,
+                0,
+                0,
+                20,
+                20
+            ],
+            "rank": 9,
+            "prevRank": 10
         },
         {
             "name": "Team Creatininjas",
@@ -384,53 +432,17 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 0,
+                0,
                 0
             ],
-            "rank": 9,
-            "prevRank": 9
-        },
-        {
-            "name": "Team Codeblazers",
-            "color": "#eb6834",
-            "total": 590,
-            "monthly": [
-                200,
-                100,
-                170,
-                100,
-                20
-            ],
-            "weekly": [
-                50,
-                10,
-                40,
-                100,
-                40,
-                60,
-                0,
-                0,
-                0,
-                60,
-                70,
-                0,
-                50,
-                80,
-                0,
-                10,
-                0,
-                0,
-                0,
-                0,
-                20
-            ],
             "rank": 10,
-            "prevRank": 10
+            "prevRank": 9
         }
     ],
     "categories": [
         {
             "label": "Attendance",
-            "value": 5370,
+            "value": 5390,
             "color": "#EC4899"
         },
         {
