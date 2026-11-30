@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-30 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-11-30 18:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=e2189364
+// payload v=a909ca9d
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -363,6 +363,44 @@ const SAMPLE_DATA = {
             "prevRank": 8
         },
         {
+            "name": "Team Creatininjas",
+            "color": "#2a78d6",
+            "total": 620,
+            "monthly": [
+                90,
+                90,
+                130,
+                270,
+                40
+            ],
+            "weekly": [
+                50,
+                0,
+                20,
+                20,
+                40,
+                0,
+                20,
+                30,
+                0,
+                50,
+                0,
+                20,
+                110,
+                80,
+                30,
+                70,
+                40,
+                0,
+                20,
+                0,
+                0,
+                20
+            ],
+            "rank": 9,
+            "prevRank": 9
+        },
+        {
             "name": "Team Codeblazers",
             "color": "#eb6834",
             "total": 610,
@@ -397,46 +435,8 @@ const SAMPLE_DATA = {
                 20,
                 20
             ],
-            "rank": 9,
-            "prevRank": 10
-        },
-        {
-            "name": "Team Creatininjas",
-            "color": "#2a78d6",
-            "total": 600,
-            "monthly": [
-                90,
-                90,
-                130,
-                270,
-                20
-            ],
-            "weekly": [
-                50,
-                0,
-                20,
-                20,
-                40,
-                0,
-                20,
-                30,
-                0,
-                50,
-                0,
-                20,
-                110,
-                80,
-                30,
-                70,
-                40,
-                0,
-                20,
-                0,
-                0,
-                0
-            ],
             "rank": 10,
-            "prevRank": 9
+            "prevRank": 10
         }
     ],
     "categories": [
@@ -472,7 +472,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "Uncategorized",
-            "value": 235,
+            "value": 255,
             "color": "#C4C4C4"
         },
         {
