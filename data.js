@@ -1,13 +1,14 @@
-// Auto-generated 2026-11-30 18:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-01 15:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=a909ca9d
+// payload v=90c1dbff
 const SAMPLE_DATA = {
     "months": [
         "Jul",
         "Aug",
         "Sep",
         "Oct",
-        "Nov"
+        "Nov",
+        "Dec"
     ],
     "weeks": [
         1,
@@ -67,7 +68,8 @@ const SAMPLE_DATA = {
                 437,
                 140,
                 690,
-                80
+                80,
+                0
             ],
             "weekly": [
                 50,
@@ -105,7 +107,8 @@ const SAMPLE_DATA = {
                 217,
                 230,
                 390,
-                95
+                95,
+                0
             ],
             "weekly": [
                 50,
@@ -137,13 +140,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team PEEPs",
             "color": "#eda100",
-            "total": 1020,
+            "total": 1060,
             "monthly": [
                 190,
                 90,
                 320,
                 340,
-                80
+                80,
+                40
             ],
             "weekly": [
                 50,
@@ -167,7 +171,7 @@ const SAMPLE_DATA = {
                 20,
                 0,
                 60,
-                0
+                40
             ],
             "rank": 3,
             "prevRank": 3
@@ -181,7 +185,8 @@ const SAMPLE_DATA = {
                 165,
                 140,
                 315,
-                100
+                100,
+                0
             ],
             "weekly": [
                 50,
@@ -219,7 +224,8 @@ const SAMPLE_DATA = {
                 210,
                 140,
                 240,
-                70
+                70,
+                0
             ],
             "weekly": [
                 50,
@@ -257,7 +263,8 @@ const SAMPLE_DATA = {
                 150,
                 220,
                 240,
-                80
+                80,
+                0
             ],
             "weekly": [
                 60,
@@ -295,7 +302,8 @@ const SAMPLE_DATA = {
                 125,
                 80,
                 505,
-                20
+                20,
+                0
             ],
             "weekly": [
                 50,
@@ -333,7 +341,8 @@ const SAMPLE_DATA = {
                 105,
                 170,
                 220,
-                150
+                150,
+                0
             ],
             "weekly": [
                 50,
@@ -371,7 +380,8 @@ const SAMPLE_DATA = {
                 90,
                 130,
                 270,
-                40
+                40,
+                0
             ],
             "weekly": [
                 50,
@@ -409,7 +419,8 @@ const SAMPLE_DATA = {
                 100,
                 170,
                 100,
-                40
+                40,
+                0
             ],
             "weekly": [
                 50,
@@ -442,7 +453,7 @@ const SAMPLE_DATA = {
     "categories": [
         {
             "label": "Attendance",
-            "value": 5390,
+            "value": 5430,
             "color": "#EC4899"
         },
         {
