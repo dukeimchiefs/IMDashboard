@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-01 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-03 15:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=90c1dbff
+// payload v=2ccda897
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -140,14 +140,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team PEEPs",
             "color": "#eda100",
-            "total": 1060,
+            "total": 1080,
             "monthly": [
                 190,
                 90,
                 320,
                 340,
                 80,
-                40
+                60
             ],
             "weekly": [
                 50,
@@ -171,7 +171,7 @@ const SAMPLE_DATA = {
                 20,
                 0,
                 60,
-                40
+                60
             ],
             "rank": 3,
             "prevRank": 3
@@ -453,7 +453,7 @@ const SAMPLE_DATA = {
     "categories": [
         {
             "label": "Attendance",
-            "value": 5430,
+            "value": 5450,
             "color": "#EC4899"
         },
         {
