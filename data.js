@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-03 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-04 12:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=2ccda897
+// payload v=b6663570
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -140,14 +140,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team PEEPs",
             "color": "#eda100",
-            "total": 1080,
+            "total": 1220,
             "monthly": [
                 190,
                 90,
                 320,
                 340,
                 80,
-                60
+                200
             ],
             "weekly": [
                 50,
@@ -171,10 +171,49 @@ const SAMPLE_DATA = {
                 20,
                 0,
                 60,
-                60
+                200
             ],
             "rank": 3,
             "prevRank": 3
+        },
+        {
+            "name": "Team Hemoglobbers",
+            "color": "#4a3aa7",
+            "total": 870,
+            "monthly": [
+                70,
+                125,
+                80,
+                505,
+                20,
+                70
+            ],
+            "weekly": [
+                50,
+                0,
+                0,
+                20,
+                45,
+                20,
+                40,
+                20,
+                0,
+                20,
+                60,
+                0,
+                10,
+                185,
+                50,
+                240,
+                20,
+                0,
+                0,
+                0,
+                20,
+                70
+            ],
+            "rank": 4,
+            "prevRank": 7
         },
         {
             "name": "Team Remissionaries",
@@ -212,7 +251,7 @@ const SAMPLE_DATA = {
                 20,
                 0
             ],
-            "rank": 4,
+            "rank": 5,
             "prevRank": 4
         },
         {
@@ -251,7 +290,7 @@ const SAMPLE_DATA = {
                 60,
                 0
             ],
-            "rank": 5,
+            "rank": 6,
             "prevRank": 5
         },
         {
@@ -290,47 +329,8 @@ const SAMPLE_DATA = {
                 50,
                 0
             ],
-            "rank": 6,
-            "prevRank": 6
-        },
-        {
-            "name": "Team Hemoglobbers",
-            "color": "#4a3aa7",
-            "total": 800,
-            "monthly": [
-                70,
-                125,
-                80,
-                505,
-                20,
-                0
-            ],
-            "weekly": [
-                50,
-                0,
-                0,
-                20,
-                45,
-                20,
-                40,
-                20,
-                0,
-                20,
-                60,
-                0,
-                10,
-                185,
-                50,
-                240,
-                20,
-                0,
-                0,
-                0,
-                20,
-                0
-            ],
             "rank": 7,
-            "prevRank": 7
+            "prevRank": 6
         },
         {
             "name": "Team Scopetrotters",
@@ -374,14 +374,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Creatininjas",
             "color": "#2a78d6",
-            "total": 620,
+            "total": 710,
             "monthly": [
                 90,
                 90,
                 130,
                 270,
                 40,
-                0
+                90
             ],
             "weekly": [
                 50,
@@ -405,7 +405,7 @@ const SAMPLE_DATA = {
                 20,
                 0,
                 0,
-                20
+                110
             ],
             "rank": 9,
             "prevRank": 9
@@ -453,7 +453,7 @@ const SAMPLE_DATA = {
     "categories": [
         {
             "label": "Attendance",
-            "value": 5450,
+            "value": 5530,
             "color": "#EC4899"
         },
         {
@@ -483,7 +483,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "Uncategorized",
-            "value": 255,
+            "value": 475,
             "color": "#C4C4C4"
         },
         {
