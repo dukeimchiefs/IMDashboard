@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-07 18:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-08 09:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=8faa7215
+// payload v=c633d093
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -379,7 +379,7 @@ const SAMPLE_DATA = {
                 125
             ],
             "rank": 8,
-            "prevRank": 9
+            "prevRank": 8
         },
         {
             "name": "Team Scopetrotters",
@@ -419,7 +419,7 @@ const SAMPLE_DATA = {
                 0
             ],
             "rank": 9,
-            "prevRank": 8
+            "prevRank": 9
         },
         {
             "name": "Team Codeblazers",
