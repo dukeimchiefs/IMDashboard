@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-08 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-08 18:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=ca696a39
+// payload v=3957c34b
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -104,14 +104,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Stentinels",
             "color": "#e34948",
-            "total": 1322,
+            "total": 1362,
             "monthly": [
                 300,
                 217,
                 230,
                 390,
                 95,
-                90
+                130
             ],
             "weekly": [
                 50,
@@ -136,7 +136,7 @@ const SAMPLE_DATA = {
                 30,
                 25,
                 0,
-                90
+                130
             ],
             "rank": 2,
             "prevRank": 3
@@ -424,14 +424,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Codeblazers",
             "color": "#eb6834",
-            "total": 670,
+            "total": 710,
             "monthly": [
                 200,
                 100,
                 170,
                 100,
                 40,
-                60
+                100
             ],
             "weekly": [
                 50,
@@ -456,7 +456,7 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 60,
-                20
+                60
             ],
             "rank": 10,
             "prevRank": 10
@@ -490,7 +490,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "Got Catch \u2018Em All",
-            "value": 1175,
+            "value": 1235,
             "color": "#4a3aa7"
         },
         {
@@ -510,7 +510,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "PCP Wins",
-            "value": 305,
+            "value": 325,
             "color": "#8B5E34"
         }
     ]
