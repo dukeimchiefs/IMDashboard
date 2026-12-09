@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-09 09:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-09 12:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=2f7f7ca1
+// payload v=02b5f794
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -64,14 +64,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Karius",
             "color": "#008300",
-            "total": 1557,
+            "total": 1607,
             "monthly": [
                 130,
                 437,
                 140,
                 690,
                 80,
-                80
+                130
             ],
             "weekly": [
                 50,
@@ -96,7 +96,7 @@ const SAMPLE_DATA = {
                 0,
                 40,
                 60,
-                20
+                70
             ],
             "rank": 1,
             "prevRank": 1
@@ -510,7 +510,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "PCP Wins",
-            "value": 425,
+            "value": 475,
             "color": "#8B5E34"
         }
     ]
