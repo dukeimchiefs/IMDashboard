@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-08 18:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-09 09:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=3957c34b
+// payload v=2f7f7ca1
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -139,7 +139,7 @@ const SAMPLE_DATA = {
                 130
             ],
             "rank": 2,
-            "prevRank": 3
+            "prevRank": 2
         },
         {
             "name": "Team PEEPs",
@@ -179,19 +179,19 @@ const SAMPLE_DATA = {
                 70
             ],
             "rank": 3,
-            "prevRank": 2
+            "prevRank": 3
         },
         {
             "name": "Team Glandiators",
             "color": "#0891b2",
-            "total": 980,
+            "total": 1030,
             "monthly": [
                 190,
                 210,
                 140,
                 240,
                 70,
-                130
+                180
             ],
             "weekly": [
                 50,
@@ -216,7 +216,7 @@ const SAMPLE_DATA = {
                 0,
                 60,
                 60,
-                70
+                120
             ],
             "rank": 4,
             "prevRank": 4
@@ -224,14 +224,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Hemoglobbers",
             "color": "#4a3aa7",
-            "total": 930,
+            "total": 980,
             "monthly": [
                 70,
                 125,
                 80,
                 505,
                 20,
-                130
+                180
             ],
             "weekly": [
                 50,
@@ -256,7 +256,7 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 110,
-                20
+                70
             ],
             "rank": 5,
             "prevRank": 5
@@ -510,7 +510,7 @@ const SAMPLE_DATA = {
         },
         {
             "label": "PCP Wins",
-            "value": 325,
+            "value": 425,
             "color": "#8B5E34"
         }
     ]
