@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-09 15:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-10 09:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=9ed772bf
+// payload v=21860227
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -139,7 +139,7 @@ const SAMPLE_DATA = {
                 150
             ],
             "rank": 2,
-            "prevRank": 3
+            "prevRank": 2
         },
         {
             "name": "Team Stentinels",
@@ -179,7 +179,7 @@ const SAMPLE_DATA = {
                 130
             ],
             "rank": 3,
-            "prevRank": 2
+            "prevRank": 3
         },
         {
             "name": "Team Glandiators",
@@ -299,7 +299,7 @@ const SAMPLE_DATA = {
                 185
             ],
             "rank": 6,
-            "prevRank": 8
+            "prevRank": 6
         },
         {
             "name": "Team Remissionaries",
@@ -339,7 +339,7 @@ const SAMPLE_DATA = {
                 20
             ],
             "rank": 7,
-            "prevRank": 6
+            "prevRank": 7
         },
         {
             "name": "Team Jointventurers",
@@ -379,7 +379,7 @@ const SAMPLE_DATA = {
                 20
             ],
             "rank": 8,
-            "prevRank": 7
+            "prevRank": 8
         },
         {
             "name": "Team Scopetrotters",
