@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-10 12:00 by refresh_data.py — do not edit manually.
+// Auto-generated 2026-12-10 15:00 by refresh_data.py — do not edit manually.
 // To refresh: run python3 refresh_data.py then commit data.js
-// payload v=4418a32f
+// payload v=856da349
 const SAMPLE_DATA = {
     "months": [
         "Jul",
@@ -64,14 +64,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Karius",
             "color": "#008300",
-            "total": 1667,
+            "total": 1687,
             "monthly": [
                 130,
                 437,
                 140,
                 690,
                 80,
-                190
+                210
             ],
             "weekly": [
                 50,
@@ -96,7 +96,7 @@ const SAMPLE_DATA = {
                 0,
                 40,
                 60,
-                130
+                150
             ],
             "rank": 1,
             "prevRank": 1
@@ -104,14 +104,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team PEEPs",
             "color": "#eda100",
-            "total": 1480,
+            "total": 1520,
             "monthly": [
                 190,
                 90,
                 320,
                 340,
                 80,
-                460
+                500
             ],
             "weekly": [
                 50,
@@ -136,7 +136,7 @@ const SAMPLE_DATA = {
                 0,
                 60,
                 220,
-                240
+                280
             ],
             "rank": 2,
             "prevRank": 2
@@ -144,14 +144,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Stentinels",
             "color": "#e34948",
-            "total": 1362,
+            "total": 1402,
             "monthly": [
                 300,
                 217,
                 230,
                 390,
                 95,
-                130
+                170
             ],
             "weekly": [
                 50,
@@ -176,7 +176,7 @@ const SAMPLE_DATA = {
                 30,
                 25,
                 0,
-                130
+                170
             ],
             "rank": 3,
             "prevRank": 3
@@ -184,14 +184,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Glandiators",
             "color": "#0891b2",
-            "total": 1135,
+            "total": 1175,
             "monthly": [
                 190,
                 210,
                 140,
                 240,
                 70,
-                285
+                325
             ],
             "weekly": [
                 50,
@@ -216,7 +216,7 @@ const SAMPLE_DATA = {
                 0,
                 60,
                 60,
-                225
+                265
             ],
             "rank": 4,
             "prevRank": 4
@@ -264,14 +264,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Remissionaries",
             "color": "#9d174d",
-            "total": 960,
+            "total": 980,
             "monthly": [
                 150,
                 165,
                 140,
                 315,
                 100,
-                90
+                110
             ],
             "weekly": [
                 50,
@@ -296,7 +296,7 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 0,
-                90
+                110
             ],
             "rank": 6,
             "prevRank": 7
@@ -304,14 +304,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Creatininjas",
             "color": "#2a78d6",
-            "total": 895,
+            "total": 935,
             "monthly": [
                 90,
                 90,
                 130,
                 270,
                 40,
-                275
+                315
             ],
             "weekly": [
                 50,
@@ -336,7 +336,7 @@ const SAMPLE_DATA = {
                 0,
                 0,
                 110,
-                185
+                225
             ],
             "rank": 7,
             "prevRank": 6
@@ -344,14 +344,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Jointventurers",
             "color": "#e87ba4",
-            "total": 870,
+            "total": 890,
             "monthly": [
                 140,
                 150,
                 220,
                 240,
                 80,
-                40
+                60
             ],
             "weekly": [
                 60,
@@ -376,7 +376,7 @@ const SAMPLE_DATA = {
                 30,
                 50,
                 20,
-                20
+                40
             ],
             "rank": 8,
             "prevRank": 8
@@ -424,14 +424,14 @@ const SAMPLE_DATA = {
         {
             "name": "Team Codeblazers",
             "color": "#eb6834",
-            "total": 730,
+            "total": 770,
             "monthly": [
                 200,
                 100,
                 170,
                 100,
                 40,
-                120
+                160
             ],
             "weekly": [
                 50,
@@ -456,7 +456,7 @@ const SAMPLE_DATA = {
                 0,
                 20,
                 60,
-                80
+                120
             ],
             "rank": 10,
             "prevRank": 10
@@ -465,7 +465,7 @@ const SAMPLE_DATA = {
     "categories": [
         {
             "label": "Attendance",
-            "value": 6330,
+            "value": 6590,
             "color": "#EC4899"
         },
         {
