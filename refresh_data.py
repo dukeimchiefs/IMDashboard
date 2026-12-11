@@ -161,7 +161,8 @@ CATEGORY_COLORS = {
 # Bonus periods: every point dated within [start, end] (inclusive) is
 # multiplied — attendance, texted and workbook points alike. Applied once, in
 # apply_multipliers() just before aggregate(), so the source data and the
-# workbook are never changed and a period can be removed by deleting its line.
+# workbook are never changed. A period ends by itself after its last day; keep
+# the line afterwards, because deleting it takes the bonus back from the totals.
 POINT_MULTIPLIERS = [
     # (first day,          last day,            factor, why)
     (datetime(2026, 12, 7), datetime(2026, 12, 13), 2, 'Double points week'),
