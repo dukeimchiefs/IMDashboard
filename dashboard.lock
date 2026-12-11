@@ -1,0 +1,3 @@
+Dashboard locked for the Holiday Party (2026-12-11).
+While this file exists, sync_and_publish.sh collects points but does not update the site.
+To unlock: delete this file and the "Locked sign" block in index.html, then run the sync.

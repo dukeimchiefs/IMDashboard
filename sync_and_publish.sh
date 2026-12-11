@@ -193,6 +193,18 @@ if ! "$PYTHON" scrape_text_points.py; then
     text_points_failed=1
 fi
 
+# Locked: keep collecting (steps 1–2 above) but publish nothing, so the site
+# holds its standings and its "Locked" sign. Delete dashboard.lock to resume;
+# the next run then publishes everything collected while locked.
+if [ -f dashboard.lock ]; then
+    echo "==> LOCKED (dashboard.lock present) — points collected, site not updated."
+    if [ "$scrape_failed" -eq 1 ] || [ "$text_points_failed" -eq 1 ]; then
+        failure_reason='a scrape failed while the dashboard was locked'
+        exit 1
+    fi
+    exit 0
+fi
+
 echo "==> [3/5] Refreshing dashboard data..."
 refresh_status=0
 "$PYTHON" refresh_data.py || refresh_status=$?
