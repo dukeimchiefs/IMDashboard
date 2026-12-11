@@ -158,6 +158,15 @@ CATEGORY_COLORS = {
     'All Points':           '#2563EB',
 }
 
+# Bonus periods: every point dated within [start, end] (inclusive) is
+# multiplied — attendance, texted and workbook points alike. Applied once, in
+# apply_multipliers() just before aggregate(), so the source data and the
+# workbook are never changed and a period can be removed by deleting its line.
+POINT_MULTIPLIERS = [
+    # (first day,          last day,            factor, why)
+    (datetime(2026, 12, 7), datetime(2026, 12, 13), 2, 'Double points week'),
+]
+
 # Lower-cased name -> the spelling in CATEGORY_COLORS.
 CATEGORY_BY_LOWER = {name.lower(): name for name in CATEGORY_COLORS}
 
@@ -504,6 +513,25 @@ def week_month_label(week_num):
     return max(week_start, ACADEMIC_YEAR_START).strftime('%b')
 
 
+def apply_multipliers(events):
+    """Scale points dated inside a POINT_MULTIPLIERS period. Returns new events."""
+    out = []
+    for e in events:
+        day = e['date'].replace(hour=0, minute=0, second=0, microsecond=0)
+        factor = 1
+        for start, end, mult, why in POINT_MULTIPLIERS:
+            if start <= day <= end:
+                factor *= mult
+        out.append({**e, 'points': e['points'] * factor} if factor != 1 else e)
+    for start, end, mult, why in POINT_MULTIPLIERS:
+        base = sum(e['points'] for e in events
+                   if start <= e['date'].replace(hour=0, minute=0, second=0, microsecond=0) <= end)
+        if base:
+            print(f'[multiplier] {why} {start:%b %d}–{end:%b %d}: {base:,.0f} pts x{mult} '
+                  f'= {base * mult:,.0f} (+{base * (mult - 1):,.0f}).')
+    return out
+
+
 def aggregate(events, today=None):
     """Roll events up into the shape data.js expects.
 
@@ -744,5 +772,5 @@ if __name__ == '__main__':
             print(f'[text-points] merged {len(text_events)} texted award(s).')
         events += text_events
 
-    data = aggregate(events)
+    data = aggregate(apply_multipliers(events))
     write_data_js(data)
